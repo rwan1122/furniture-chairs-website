@@ -1,6 +1,3 @@
-Project Link:
-https://rwan1122.github.io/furniture-chairs-website/
-
 # Furniture Chairs Website
 
 A single-page furniture store front, built with HTML and CSS only. No framework and no JavaScript.
